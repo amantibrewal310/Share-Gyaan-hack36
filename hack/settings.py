@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'blog',
     'crispy_forms',
+    'crispy_bootstrap4',
     'accounts',
     'survey',
 
@@ -62,6 +63,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'allauth.account.middleware.AccountMiddleware',
 ]
 
 ROOT_URLCONF = 'hack.urls'
@@ -162,3 +164,9 @@ LOGIN_REDIRECT_URL = '/'
 SITE_ID=1
 
 LOGIN_URL = 'accounts:sign_in'
+
+CRISPY_ALLOWED_TEMPLATE_PACKS = 'bootstrap4'
+CRISPY_TEMPLATE_PACK = 'bootstrap4'
+
+# Keep the primary key type the existing migrations were created with
+DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'

@@ -12,6 +12,6 @@ urlpatterns = [
     path('post/<int:pk>/update/', PostUpdateView.as_view(), name='post-update'),
     path('post/<int:pk>/delete/', PostDeleteView.as_view(), name='post-delete'),
     path('delete/<int:com_id>/', views.del_com, name='del_com'),
-    path('user/<str:username>', UserPostListView, name='user-posts'),
+    path('user/<str:username>', UserPostListView.as_view(), name='user-posts'),
     path('<int:product_id>/upvote', views.upvote, name='upvote'),
 ]
