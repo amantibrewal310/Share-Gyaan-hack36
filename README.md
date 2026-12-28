@@ -16,6 +16,14 @@ We know final years are mostly free and WILLING to share their knowledge and exp
 The problem is that there is no medium for them to interact with their juniors.
 Also the 1st, 2nd and 3rd years are struggling and learning new technologies so they also look for some help.
 
+## Launch video
+
+[![ShareGyaan launch video poster](docs/launch.jpg)](https://github.com/amantibrewal310/Share-Gyaan-hack36/releases/download/launch-video/Share-Gyaan-hack36-launch.mp4)
+
+[A junior asks, a senior accepts, in 23 seconds.](https://github.com/amantibrewal310/Share-Gyaan-hack36/releases/download/launch-video/Share-Gyaan-hack36-launch.mp4)
+The screens are recreated from this repo's code with placeholder data. Music is "Happy Beats /
+Business Moves Vol. 11" by Sascha Ende ([ende.app](https://ende.app/en)), CC BY 4.0.
+
 # Why this platfrom is neccesary? 
 
 ->  As a learner you would get a lot of instructors/tutors and 
